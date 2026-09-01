@@ -1,64 +1,71 @@
-# GitHub - David Santiago Acuña Toro
+# David Santiago Acuña Toro
 
-## Organización de Proyectos
-
-Esta carpeta contiene todos mis proyectos organizados por categoría y año académico.
+### Desarrollador de Aplicaciones Multiplataforma (DAM)
 
 ---
 
-## Estructura
+## Sobre mí
 
-```
-GitHub/
-├── 1er Año DAM/                    # Proyectos del primer año
-│   ├── 01-Programacion-Springboot/ # Ejercicios de Spring Boot
-│   ├── 02-Bases-de-Datos/          # SQL, MySQL, MongoDB
-│   ├── 03-Entornos-de-Desarrollo/  # Sesiones de desarrollo
-│   ├── 04-Lenguaje-de-Marcas/      # HTML, CSS, XML
-│   ├── 05-Programacion/            # Ejercicios de programación
-│   └── 06-Plantillas/              # Templates de proyectos
-│
-├── Master/                         # Proyectos del Máster (NO MOVER)
-│   ├── SQL/                        # Proyecto 4 - SQL
-│   ├── NOSQL/                      # Proyecto 5 - NoSQL
-│   ├── PYTHON/                     # Proyecto 3 - Katas Python
-│   └── ...
-│
-├── Proyectos-Profesionales/        # Proyectos más pulidos
-│   ├── 01-Backend-APIs/            # APIs REST, Spring Boot
-│   ├── 02-Frontend-Web/            # Web apps, Next.js
-│   └── 03-Portfolios/              # Portfolio y experimentos
-│
-└── miscosas1/                      # Carpeta original (archivar)
-```
+Estudiante de **Desarrollo de Aplicaciones Multiplataforma** con enfoque en desarrollo backend, bases de datos y arquitectura de software. Actualmente cursando el primer año de DAM y máster en desarrollo de software.
 
 ---
 
-## Proyectos Destacados (GitHub)
+## Repositorios
 
-| Proyecto | Descripción | Tecnologías |
-|----------|-------------|-------------|
-| TrabajoIntermodular1 | TechManage 1.0 - Sistema de gestión | Java, MySQL, JDBC |
-| PortalPorrones-backend | API REST inventario | Spring Boot, MongoDB |
-| asociacion-amor-fraternal | Web Asociación | Next.js, TypeScript |
-| iglesiaWeb | Sitio web iglesia | JavaScript, HTML |
+### Formación Académica
+
+| Repositorio | Descripción |
+|---|---|
+| [1er-Año-DAM](https://github.com/acusanty16-svg/1er-A-o-DAM) | Asignaturas del primer año: Spring Boot, Bases de Datos, Entornos de Desarrollo, Lenguaje de Marcas, Programación |
+| [Master](https://github.com/acusanty16-svg/Master) | Contenido del máster: Frontend, Backend y Proyectos |
+
+### Proyectos Académicos
+
+| Repositorio | Descripción |
+|---|---|
+| [Proyecto-3-Katas-Python](https://github.com/acusanty16-svg/Proyecto-3-Katas-Python---David-Santiago-Acu-a-Toro) | Katas de programación en Python para práctica de algoritmos y lógica |
+| [Proyecto-4-SQL](https://github.com/acusanty16-svg/Proyecto-4--SQL-David-Santiago-Acu-a-Toro) | Base de datos SQL avanzada con MySQL |
+| [Proyecto-5-NoSQL](https://github.com/acusanty16-svg/Proyecto-5--NoSQL-David-Santiago-Acu-a-Toro) | Implementación de bases de datos NoSQL con MongoDB y Redis |
+| [Proyecto-5-NoSQL-Website](https://github.com/acusanty16-svg/Proyecto-5--NoSQL-David-Santiago-Acu-a-Toro-Website) | Interfaz web frontend para gestión de datos NoSQL |
+
+### Recursos y Referencia
+
+| Repositorio | Descripción |
+|---|---|
+| [Recursos-y-Estudios](https://github.com/acusanty16-svg/Recursos-y-Estudios) | Apuntes, material de estudio y proyectos de referencia |
 
 ---
 
-## Stack Tecnológico
+## Tecnologías
 
-- **Backend:** Java, Spring Boot, REST APIs
-- **Bases de datos:** MySQL, MongoDB, SQL/NoSQL
-- **Frontend:** JavaScript, TypeScript, Next.js
-- **DevOps:** Docker, Git, GitHub
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+## Formación
+
+**Grado Superior — Desarrollo de Aplicaciones Multiplataforma (DAM)**
+2025 – 2027
+
+**Máster en Desarrollo de Software**
+2025 – 2026
 
 ---
 
 ## Contacto
 
-- **GitHub:** [acusanty16-svg](https://github.com/acusanty16-svg)
-- **Email:** [Tu email]
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/acusanty16-svg)
 
 ---
 
-*Última actualización: Agosto 2026*
+*Última actualización: Septiembre 2026*
