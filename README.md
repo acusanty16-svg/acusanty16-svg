@@ -23,6 +23,8 @@ Estudiante de **Desarrollo de Aplicaciones Multiplataforma** con enfoque en desa
 
 | Repositorio | Descripción |
 |---|---|
+| [Proyecto-1-Katas-Python](https://github.com/acusanty16-svg/Master/tree/main/1er-A%C3%B1o/03-Proyectos/Primer-Trabajo-Master) | Proyecto de creación de una aplicacion web con HTML y CSS |
+| [Proyecto-2-Katas-Python](https://github.com/acusanty16-svg/Master/tree/main/1er-A%C3%B1o/03-Proyectos/Segundo-Trabajo-Master) | Katas de programación en JavaScript para práctica de algoritmos y lógica |
 | [Proyecto-3-Katas-Python](https://github.com/acusanty16-svg/Proyecto-3-Katas-Python---David-Santiago-Acu-a-Toro) | Katas de programación en Python para práctica de algoritmos y lógica |
 | [Proyecto-4-SQL](https://github.com/acusanty16-svg/Proyecto-4--SQL-David-Santiago-Acu-a-Toro) | Base de datos SQL avanzada con MySQL |
 | [Proyecto-5-NoSQL](https://github.com/acusanty16-svg/Proyecto-5--NoSQL-David-Santiago-Acu-a-Toro) | Implementación de bases de datos NoSQL con MongoDB y Redis |
