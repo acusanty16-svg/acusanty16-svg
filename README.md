@@ -6,7 +6,7 @@
 
 ## Sobre mí
 
-Estudiante de **Desarrollo de Aplicaciones Multiplataforma** con enfoque en desarrollo backend, bases de datos y arquitectura de software. Actualmente cursando el primer año de DAM y máster en desarrollo de software.
+Estudiante de **Desarrollo de Aplicaciones Multiplataforma** con enfoque en desarrollo backend, bases de datos y arquitectura de software. Actualmente cursando el segundo año de DAM y máster en desarrollo de software.
 
 ---
 
@@ -16,7 +16,9 @@ Estudiante de **Desarrollo de Aplicaciones Multiplataforma** con enfoque en desa
 
 | Repositorio | Descripción |
 |---|---|
-| [1er-Año-DAM](https://github.com/acusanty16-svg/1er-A-o-DAM) | Asignaturas del primer año: Spring Boot, Bases de Datos, Entornos de Desarrollo, Lenguaje de Marcas, Programación |
+| [1er-A-o-DAM](https://github.com/acusanty16-svg/1er-A-o-DAM) | Asignaturas del primer año: Spring Boot, Bases de Datos, Entornos de Desarrollo, Lenguaje de Marcas, Programación |
+| [2do-A-o-DAM](https://github.com/acusanty16-svg/2do-A-o-DAM) | Asignaturas del segundo año: Acceso a Datos, Desarrollo de Interfaces, Programación de Servicios y Procesos, Sistema de Gestión Empresarial, Sostenibilidad, Inglés, MPO y Digitalización |
+| [Programacion-Multimedia-y-Dispositivos-Moviles](https://github.com/acusanty16-svg/Programacion-Multimedia-y-Dispositivos-Moviles) | Proyectos Android de Programación Multimedia y Dispositivos Móviles con Kotlin y Jetpack Compose |
 | [Master](https://github.com/acusanty16-svg/Master) | Contenido del máster: Frontend, Backend y Proyectos |
 
 ### Proyectos Académicos
@@ -42,6 +44,9 @@ Estudiante de **Desarrollo de Aplicaciones Multiplataforma** con enfoque en desa
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -70,4 +75,4 @@ Estudiante de **Desarrollo de Aplicaciones Multiplataforma** con enfoque en desa
 
 ---
 
-*Última actualización: Septiembre 2026*
+*Última actualización: Octubre 2026*
