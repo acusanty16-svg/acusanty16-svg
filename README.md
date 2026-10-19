@@ -21,6 +21,14 @@ Estudiante de **Desarrollo de Aplicaciones Multiplataforma** con enfoque en desa
 | [Programacion-Multimedia-y-Dispositivos-Moviles](https://github.com/acusanty16-svg/Programacion-Multimedia-y-Dispositivos-Moviles) | Proyectos Android de Programación Multimedia y Dispositivos Móviles con Kotlin y Jetpack Compose |
 | [Master](https://github.com/acusanty16-svg/Master) | Contenido del máster: Frontend, Backend y Proyectos |
 
+### Proyectos Backend
+
+| Proyecto | Descripción |
+|---|---|
+| [E-commerce](https://github.com/acusanty16-svg/1er-A-o-DAM/tree/main/01-Programacion-Springboot/E-commerce.ejercicio3) | API REST de e-commerce con Spring Boot, JPA, PostgreSQL, JWT, Docker y testing (proyecto integrador final) |
+| [BibliotecaSpring](https://github.com/acusanty16-svg/1er-A-o-DAM/tree/main/01-Programacion-Springboot/BibliotecaSpring) | API REST de gestión de biblioteca con Spring Boot, JPA, PostgreSQL, Spring Security y JWT |
+| [Redeem.app](https://github.com/acusanty16-svg/Redeem.app) | Plataforma de gestión de planes de estudio bíblico, seguimiento de hábitos y comunidad para iglesias (backend Spring Boot) |
+
 ### Proyectos Académicos
 
 | Repositorio | Descripción |
@@ -31,12 +39,6 @@ Estudiante de **Desarrollo de Aplicaciones Multiplataforma** con enfoque en desa
 | [Proyecto-4-SQL](https://github.com/acusanty16-svg/Proyecto-4--SQL-David-Santiago-Acu-a-Toro) | Base de datos SQL avanzada con MySQL |
 | [Proyecto-5-NoSQL](https://github.com/acusanty16-svg/Proyecto-5--NoSQL-David-Santiago-Acu-a-Toro) | Implementación de bases de datos NoSQL con MongoDB y Redis |
 | [Proyecto-5-NoSQL-Website](https://github.com/acusanty16-svg/Proyecto-5--NoSQL-David-Santiago-Acu-a-Toro-Website) | Interfaz web frontend para gestión de datos NoSQL |
-
-### Recursos y Referencia
-
-| Repositorio | Descripción |
-|---|---|
-| [Recursos-y-Estudios](https://github.com/acusanty16-svg/Recursos-y-Estudios) | Apuntes, material de estudio y proyectos de referencia |
 
 ---
 
