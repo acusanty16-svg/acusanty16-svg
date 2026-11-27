@@ -8,15 +8,13 @@
 <!-- Botones de Acción y Estado -->
 <p>
   <a href="mailto:acusanty16@gmail.com">
-    <img src="https://img.shields.io/badge/Contactar_por_Email-acusanty16%40gmail.com-06B6D4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Contactar_por_Email-acusanty16%40gmail.com-D97706?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://github.com/acusanty16-svg?tab=repositories">
-    <img src="https://img.shields.io/badge/Explorar_Repositorios-GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios" />
+    <img src="https://img.shields.io/badge/Explorar_Repositorios-GitHub-1C1917?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios" />
   </a>
-  <a href="https://corgoncyber.com/">
-    <img src="https://img.shields.io/badge/Prácticas_Activas-CorGon_CyberSolutions-10B981?style=for-the-badge&logo=hackthebox&logoColor=white" alt="CorGon CyberSolutions" />
-  </a>
-  <img src="https://img.shields.io/badge/Inglés-C1_Avanzado-F59E0B?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Inglés C1" />
+  <img src="https://img.shields.io/badge/Barcelona-España-E11D48?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Barcelona" />
+  <img src="https://img.shields.io/badge/Inglés-C1_Avanzado-2563EB?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Inglés C1" />
 </p>
 
 </div>
@@ -196,9 +194,9 @@
 | **Máster en Desarrollo de Software Full-Stack** | The Power Education – Prometeo | `2025 – En curso` |
 
 <p>
-  <img src="https://img.shields.io/badge/Español-Nativo-06B6D4?style=flat-square" alt="Español Nativo" />
-  <img src="https://img.shields.io/badge/Inglés-C1_Avanzado_(Profesional)-8B5CF6?style=flat-square" alt="Inglés C1" />
-  <img src="https://img.shields.io/badge/Francés-A2_Básico-10B981?style=flat-square" alt="Francés A2" />
+  <img src="https://img.shields.io/badge/Español-Nativo-D97706?style=flat-square" alt="Español Nativo" />
+  <img src="https://img.shields.io/badge/Inglés-C1_Avanzado_(Profesional)-E11D48?style=flat-square" alt="Inglés C1" />
+  <img src="https://img.shields.io/badge/Francés-A2_Básico-2563EB?style=flat-square" alt="Francés A2" />
 </p>
 
 <br/>
