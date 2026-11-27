@@ -1,0 +1,64 @@
+<svg width="1200" height="272" viewBox="0 0 1200 272" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Perfil técnico en formato de terminal de código">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="1200" y2="272" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090D1A" />
+      <stop offset="100%" stop-color="#0E172A" />
+    </linearGradient>
+    <linearGradient id="termTop" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#8B5CF6" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes pulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    .cur { animation: blink 1s steps(1, end) infinite; }
+    .dot { animation: pulse 2s ease-in-out infinite; }
+  </style>
+
+  <rect x="0" y="0" width="1200" height="272" rx="14" fill="url(#termBg)" stroke="#1E293B" stroke-width="1.5" />
+  <rect x="0" y="0" width="1200" height="3" rx="2" fill="url(#termTop)" />
+
+  <!-- Terminal Header -->
+  <rect x="1" y="3" width="1198" height="36" fill="#0B1120" />
+  <line x1="1" y1="39" x2="1199" y2="39" stroke="#1E293B" stroke-width="1" />
+  <circle cx="24" cy="21" r="5" fill="#F43F5E" />
+  <circle cx="42" cy="21" r="5" fill="#F59E0B" />
+  <circle cx="60" cy="21" r="5" fill="#10B981" />
+  <text x="84" y="25" class="mono" font-size="12" fill="#94A3B8">david.config.ts  —  ~/acusanty16-svg</text>
+  <circle class="dot" cx="1072" cy="21" r="4" fill="#34D399" />
+  <text x="1084" y="25" class="mono" font-size="11" fill="#6EE7B7">SECURE_BY_DESIGN</text>
+
+  <!-- Line numbers gutter -->
+  <rect x="1" y="40" width="48" height="231" fill="#070B14" />
+  <line x1="49" y1="40" x2="49" y2="271" stroke="#1E293B" stroke-width="1" />
+
+  <g class="mono" font-size="13" fill="#475569" text-anchor="end">
+    <text x="38" y="66">01</text>
+    <text x="38" y="90">02</text>
+    <text x="38" y="114">03</text>
+    <text x="38" y="138">04</text>
+    <text x="38" y="162">05</text>
+    <text x="38" y="186">06</text>
+    <text x="38" y="210">07</text>
+    <text x="38" y="234">08</text>
+    <text x="38" y="258">09</text>
+  </g>
+
+  <!-- Syntax highlighted code -->
+  <g class="mono" font-size="13.5">
+    <text x="68" y="66"><tspan fill="#C084FC">export const</tspan> <tspan fill="#38BDF8" font-weight="700">developer</tspan> <tspan fill="#94A3B8">=</tspan> <tspan fill="#FBBF24">{</tspan></text>
+    <text x="88" y="90"><tspan fill="#7DD3FC">rol</tspan><tspan fill="#94A3B8">:</tspan>         <tspan fill="#34D399">"Junior Backend &amp; Full-Stack Developer"</tspan><tspan fill="#94A3B8">,</tspan></text>
+    <text x="88" y="114"><tspan fill="#7DD3FC">practicas</tspan><tspan fill="#94A3B8">:</tspan>   <tspan fill="#34D399">"CorGon CyberSolutions — Ciberseguridad y Desarrollo (Nov 2026 – Actualidad)"</tspan><tspan fill="#94A3B8">,</tspan></text>
+    <text x="88" y="138"><tspan fill="#7DD3FC">formacion</tspan><tspan fill="#94A3B8">:</tspan>   <tspan fill="#FBBF24">[</tspan><tspan fill="#34D399">"2º Grado Superior DAM"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#34D399">"Máster Full-Stack (The Power – Prometeo)"</tspan><tspan fill="#FBBF24">]</tspan><tspan fill="#94A3B8">,</tspan></text>
+    <text x="88" y="162"><tspan fill="#7DD3FC">especialidad</tspan><tspan fill="#94A3B8">:</tspan> <tspan fill="#FBBF24">[</tspan><tspan fill="#34D399">"APIs REST"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#34D399">"SQL/NoSQL"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#34D399">"OWASP Top 10"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#34D399">"Docker &amp; Ubuntu Server"</tspan><tspan fill="#FBBF24">]</tspan><tspan fill="#94A3B8">,</tspan></text>
+    <text x="88" y="186"><tspan fill="#7DD3FC">idiomas</tspan><tspan fill="#94A3B8">:</tspan>     <tspan fill="#FBBF24">{</tspan> <tspan fill="#7DD3FC">es</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#34D399">"Nativo"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#7DD3FC">en</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#FDE047">"C1 Avanzado"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#7DD3FC">fr</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#34D399">"A2 Básico"</tspan> <tspan fill="#FBBF24">}</tspan><tspan fill="#94A3B8">,</tspan></text>
+    <text x="88" y="210"><tspan fill="#7DD3FC">ubicacion</tspan><tspan fill="#94A3B8">:</tspan>   <tspan fill="#34D399">"Barcelona, España"</tspan><tspan fill="#94A3B8">,</tspan></text>
+    <text x="88" y="234"><tspan fill="#7DD3FC">disponible</tspan><tspan fill="#94A3B8">:</tspan>  <tspan fill="#C084FC" font-weight="700">true</tspan>  <tspan fill="#64748B">// Abierto a proyectos y oportunidades Junior Backend / Full-Stack</tspan></text>
+    <text x="68" y="258"><tspan fill="#FBBF24">}</tspan><tspan fill="#94A3B8">;</tspan></text>
+    <rect class="cur" x="92" y="246" width="8" height="14" rx="1.5" fill="#38BDF8" />
+  </g>
+</svg>

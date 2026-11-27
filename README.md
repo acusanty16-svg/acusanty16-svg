@@ -1,104 +1,211 @@
 <div align="center">
 
-# David Santiago Acuña Toro
+<!-- Banner Hero Dinámico Programado en SVG -->
+<img src="./assets/hero-banner.svg" alt="David Santiago Acuña Toro — Junior Backend & Full-Stack Developer" width="100%" />
 
-### Junior Backend & Full-Stack Developer · Ciberseguridad
+<br/>
 
-**Barcelona, España** · 2.º DAM & Máster Full-Stack · Prácticas en **CorGon CyberSolutions** · Inglés **C1**
-
+<!-- Botones de Acción y Estado -->
 <p>
   <a href="mailto:acusanty16@gmail.com">
-    <img src="https://img.shields.io/badge/Email-acusanty16%40gmail.com-1F2937?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+    <img src="https://img.shields.io/badge/Contactar_por_Email-acusanty16%40gmail.com-06B6D4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
-  <a href="https://github.com/acusanty16-svg">
-    <img src="https://img.shields.io/badge/GitHub-acusanty16--svg-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="https://github.com/acusanty16-svg?tab=repositories">
+    <img src="https://img.shields.io/badge/Explorar_Repositorios-GitHub-8B5CF6?style=for-the-badge&logo=github&logoColor=white" alt="Repositorios" />
   </a>
   <a href="https://corgoncyber.com/">
-    <img src="https://img.shields.io/badge/Prácticas-CorGon_CyberSolutions-0F766E?style=for-the-badge&logo=shield&logoColor=white" alt="CorGon CyberSolutions" />
+    <img src="https://img.shields.io/badge/Prácticas_Activas-CorGon_CyberSolutions-10B981?style=for-the-badge&logo=hackthebox&logoColor=white" alt="CorGon CyberSolutions" />
   </a>
+  <img src="https://img.shields.io/badge/Inglés-C1_Avanzado-F59E0B?style=for-the-badge&logo=googletranslate&logoColor=white" alt="Inglés C1" />
 </p>
 
 </div>
 
----
+<br/>
 
-## Sobre mí
+<!-- Terminal de Perfil Programada -->
+<div align="center">
+  <img src="./assets/terminal-profile.svg" alt="david.config.ts — Perfil técnico" width="100%" />
+</div>
 
-Desarrollador en formación cursando **2.º año de Desarrollo de Aplicaciones Multiplataforma (DAM)** y **Máster Full-Stack** en *The Power Education – Prometeo*, actualmente en prácticas de **Desarrollo de Software y Ciberseguridad** en [CorGon CyberSolutions](https://corgoncyber.com/).
+<br/>
 
-Mi foco técnico está en construir **APIs REST mantenibles, sistemas backend escalables, persistencia SQL/NoSQL y entornos reproducibles en Linux y Docker**, aplicando principios de **arquitectura limpia, testing automatizado y seguridad desde el diseño (*Secure by Design* · OWASP Top 10)**.
+<img src="./assets/divider.svg" alt="" width="100%" />
 
-- **Backend & Arquitectura:** Java (Spring Boot, Hibernate/JPA, JDBC, concurrencia), Node.js (Express) y Python.
-- **Bases de Datos:** PostgreSQL, MySQL, MongoDB, Redis (gestión de sesiones JWT con TTL) y Supabase.
-- **Seguridad & Calidad:** Auditoría web Black Box (OWASP Top 10: SQLi, IDOR, XSS, CSRF), Spring Security, JWT, JUnit 5 y Testcontainers.
-- **Sistemas & Multiplataforma:** Linux (Ubuntu Server, SSH, Bash), Docker / Docker Compose, React/Vite, Dart/Flutter y Android (Kotlin / Jetpack Compose).
+<br/>
 
----
+## ⚡ Pilares de Ingeniería
 
-## Experiencia Técnica
+<div align="center">
+  <img src="./assets/pillars-grid.svg" alt="Pilares técnicos: Backend, Datos, Seguridad y Sistemas" width="100%" />
+</div>
 
-**Desarrollador en Prácticas — Ciberseguridad y Desarrollo de Software**  
-**CorGon CyberSolutions** ([corgoncyber.com](https://corgoncyber.com/)) · *Noviembre 2026 – Actualidad*
+<br/>
 
-- Ejecución de auditorías de seguridad web *Black Box* sobre entornos de laboratorio (**OWASP Top 10**: SQLi, IDOR, XSS, CSRF y análisis de cabeceras/sesiones HTTP) y diseño de remediaciones en backend.
-- Desarrollo y estructuración de proyectos en Java aplicando arquitectura modular por capas (**MVC / MVP**), revisión de código, buenas prácticas *Secure by Design* y control de versiones en Git/GitHub.
-- Operación y administración de servidores **Linux (Ubuntu Server)** vía SSH y contenedores **Docker** para laboratorios aislados, hardening básico y despliegues reproducibles.
+<img src="./assets/divider.svg" alt="" width="100%" />
 
----
+<br/>
 
-## Proyectos Destacados
+## 🛡️ Experiencia Técnica Actual
 
-### Backend, Arquitectura y Full-Stack
+> ### **Desarrollador en Prácticas — Ciberseguridad y Desarrollo de Software**
+> **[CorGon CyberSolutions](https://corgoncyber.com/)** · `Nov 2026 – Actualidad` · `Barcelona / Remoto`
+>
+> - 🔍 **Auditoría Web Black Box (OWASP Top 10):** análisis práctico de vulnerabilidades (**SQLi, IDOR, XSS, CSRF**, cabeceras y sesiones HTTP) y diseño de remediaciones en backend.
+> - 🧩 **Arquitectura & Calidad Java:** desarrollo y revisión de aplicaciones modulares (**MVC / MVP**) bajo principios *Secure by Design* y control de versiones en Git/GitHub.
+> - 🐳 **Infraestructura & Hardening:** administración de servidores **Ubuntu Server vía SSH** y despliegue de laboratorios aislados y reproducibles con **Docker**.
 
-| Proyecto | Enfoque Técnico | Stack |
+<br/>
+
+<img src="./assets/divider.svg" alt="" width="100%" />
+
+<br/>
+
+## 🚀 Proyectos Destacados
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⛪ <a href="https://github.com/acusanty16-svg/Redeem.app">Redeem.app</a></h3>
+      <p><strong>Plataforma Multi-Tenant de Gestión y Hábitos</strong></p>
+      <p>Arquitectura multi-campus aislada por <code>iglesia_id</code> con sistema de <em>Doble Vía</em> (grupal + devocional privado), control de roles <strong>RBAC</strong> y autenticación híbrida <strong>JWT + Redis (TTL 30 min)</strong>.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+        <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛒 <a href="https://github.com/acusanty16-svg/1er-A-o-DAM/tree/main/01-Programacion-Springboot/E-commerce.ejercicio3">E-commerce REST API</a></h3>
+      <p><strong>Backend de Comercio Electrónico por Capas</strong></p>
+      <p>API REST con separación de DTOs, servicios, repositorios, borrado lógico (<em>soft delete</em>), manejo global de excepciones, seguridad <strong>JWT</strong>, <strong>PostgreSQL</strong> y contenedores Docker.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" />
+        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎵 <a href="https://github.com/acusanty16-svg/Proyecto-5--NoSQL-David-Santiago-Acu-a-Toro">Sistema Full-Stack NoSQL</a> · <a href="https://github.com/acusanty16-svg/Proyecto-5--NoSQL-David-Santiago-Acu-a-Toro-Website">Web</a></h3>
+      <p><strong>API REST + Cliente SPA en Tiempo Real</strong></p>
+      <p>Backend estructurado (rutas, middlewares, controladores y modelos) conectado a MongoDB y consumido por una aplicación frontend moderna con Vite y JavaScript ES6+.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+        <img src="https://img.shields.io/badge/Express-1E293B?style=flat-square&logo=express&logoColor=white" />
+        <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+        <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📚 <a href="https://github.com/acusanty16-svg/1er-A-o-DAM/tree/main/01-Programacion-Springboot/BibliotecaSpring">BibliotecaSpring</a> &amp; ✈️ <a href="https://github.com/acusanty16-svg/Proyecto-4--SQL-David-Santiago-Acu-a-Toro">Analítica SQL</a></h3>
+      <p><strong>Persistencia Relacional &amp; Seguridad Backend</strong></p>
+      <p>API de biblioteca protegida con Spring Security + JWT sobre PostgreSQL, junto con un proyecto de consultas analíticas complejas sobre bases de datos de vuelos y reservas.</p>
+      <p>
+        <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" />
+        <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+        <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" />
+        <img src="https://img.shields.io/badge/SQL-025E8C?style=flat-square&logo=databricks&logoColor=white" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><b>📂 Ver todos los repositorios de formación, mobile y aplicaciones web propias</b></summary>
+  <br/>
+
+| Repositorio | Descripción | Stack Clave |
 |---|---|---|
-| **[Redeem.app](https://github.com/acusanty16-svg/Redeem.app)** | Plataforma *multi-tenant* (multi-campus) para gestión de planes de estudio bíblico, hábitos y comunidad con arquitectura de Doble Vía, autenticación JWT respaldada por Redis (TTL 30 min) y RBAC. | `Java 21` `Spring Boot` `MongoDB` `Redis` `JWT` `Testcontainers` `Docker` `Flutter` |
-| **[E-commerce REST API](https://github.com/acusanty16-svg/1er-A-o-DAM/tree/main/01-Programacion-Springboot/E-commerce.ejercicio3)** | API REST de comercio electrónico con arquitectura por capas, manejo global de excepciones, seguridad JWT, contenedorización y pruebas. | `Java` `Spring Boot` `JPA` `PostgreSQL` `JWT` `Docker` |
-| **[BibliotecaSpring](https://github.com/acusanty16-svg/1er-A-o-DAM/tree/main/01-Programacion-Springboot/BibliotecaSpring)** | Servicio backend de gestión de biblioteca con persistencia relacional y control de acceso autenticado. | `Java` `Spring Boot` `Spring Security` `JWT` `PostgreSQL` |
-| **[Sistema Full-Stack NoSQL](https://github.com/acusanty16-svg/Proyecto-5--NoSQL-David-Santiago-Acu-a-Toro)** · **[Web](https://github.com/acusanty16-svg/Proyecto-5--NoSQL-David-Santiago-Acu-a-Toro-Website)** | API REST estructurada (rutas, middlewares, controladores y modelos) conectada a interfaz web SPA que consume los endpoints en tiempo real. | `Node.js` `Express` `MongoDB` `JavaScript ES6+` `Vite` |
-| **[Analítica SQL — Vuelos y Reservas](https://github.com/acusanty16-svg/Proyecto-4--SQL-David-Santiago-Acu-a-Toro)** | Consultas analíticas complejas, integridad referencial y explotación de datos sobre base de datos relacional de reservas aéreas. | `PostgreSQL` `SQL` |
-| **[40 Katas de Python](https://github.com/acusanty16-svg/Proyecto-3-Katas-Python---David-Santiago-Acu-a-Toro)** | Resolución estructurada de 40 problemas de algoritmia, estructuras de datos y lógica de programación. | `Python` `Jupyter` |
+| **[2do-A-o-DAM](https://github.com/acusanty16-svg/2do-A-o-DAM)** | Acceso a Datos (XML/JAXB, Hibernate ORM, Spring Boot JPA), PSP (procesos, hilos y sincronización), Interfaces (Dart/Supabase) y SGE (Odoo ERP con Docker/Ubuntu). | `Java` `Hibernate` `Spring Boot` `Dart` `Docker` |
+| **[1er-A-o-DAM](https://github.com/acusanty16-svg/1er-A-o-DAM)** | Fundamentos de Java (POO, Streams, ficheros), Spring Boot, Bases de Datos SQL/MySQL, Entornos de Desarrollo y Lenguaje de Marcas. | `Java` `Spring Boot` `MySQL` `HTML5/CSS3` |
+| **[Programacion-Multimedia-y-Dispositivos-Moviles](https://github.com/acusanty16-svg/Programacion-Multimedia-y-Dispositivos-Moviles)** | Aplicaciones Android nativas con arquitectura moderna. | `Kotlin` `Android` `Jetpack Compose` |
+| **[Master](https://github.com/acusanty16-svg/Master)** | Proyectos del Máster Full-Stack: Frontend (JS ES6+, Vite) y Backend (Node.js, Express, MongoDB, Python, ingesta CSV→JSON). | `Node.js` `Python` `Express` `Vite` |
+| **[Proyecto-3-Katas-Python](https://github.com/acusanty16-svg/Proyecto-3-Katas-Python---David-Santiago-Acu-a-Toro)** | 40 katas de algoritmia, estructuras de datos y lógica de programación. | `Python` `Jupyter` |
+| **[Recursos-y-Estudios](https://github.com/acusanty16-svg/Recursos-y-Estudios)** | Apps web propias interactivas (Estudio Bíblico SPA con Google Drive sync, Club de la Lámpara bilingüe, Desafío 119:9 con Supabase) y prototipo Spring Boot. | `React` `TypeScript` `Tailwind` `Supabase` |
 
-### Formación Académica y Laboratorios
+</details>
 
-| Repositorio | Contenido |
-|---|---|
-| **[2do-A-o-DAM](https://github.com/acusanty16-svg/2do-A-o-DAM)** | Acceso a Datos (XML/JAXB, Hibernate ORM, Spring Boot JPA), Servicios y Procesos (procesos, hilos y sincronización), Interfaces (Dart/Supabase) y SGE (Odoo ERP con Docker en Ubuntu Server). |
-| **[1er-A-o-DAM](https://github.com/acusanty16-svg/1er-A-o-DAM)** | Fundamentos de Java (POO, colecciones, Streams), Spring Boot, Bases de Datos SQL/MySQL, Entornos de Desarrollo y Lenguaje de Marcas. |
-| **[Programacion-Multimedia-y-Dispositivos-Moviles](https://github.com/acusanty16-svg/Programacion-Multimedia-y-Dispositivos-Moviles)** | Aplicaciones móviles nativas para Android desarrolladas con Kotlin y Jetpack Compose. |
-| **[Master](https://github.com/acusanty16-svg/Master)** | Prácticas y proyectos del Máster Full-Stack: Frontend (HTML5, CSS3, JS ES6+, Vite) y Backend (Node.js, Express, MongoDB, Python, scripting e ingesta CSV/JSON). |
-| **[Recursos-y-Estudios](https://github.com/acusanty16-svg/Recursos-y-Estudios)** | Aplicaciones web interactivas propias en React/TypeScript/Vite/Tailwind/Supabase (Estudio Bíblico SPA, Club de la Lámpara bilingüe, Desafío 119:9) y prototipo backend en Spring Boot. |
+<br/>
 
----
+<img src="./assets/divider.svg" alt="" width="100%" />
 
-## Stack Tecnológico
+<br/>
 
-| Área | Tecnologías |
-|---|---|
-| **Lenguajes** | ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-025E8C?style=flat-square&logo=postgresql&logoColor=white) |
-| **Backend & APIs** | ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Spring Security](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white) ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white) |
-| **Bases de Datos** | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=black) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) |
-| **Frontend & Mobile** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white) ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=black) ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white) |
-| **Sistemas, Testing y Seguridad** | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu_Server-E95420?style=flat-square&logo=ubuntu&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![JUnit5](https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Odoo](https://img.shields.io/badge/Odoo_ERP-714B67?style=flat-square&logo=odoo&logoColor=white) |
-
----
-
-## Formación e Idiomas
-
-| Formación | Centro | Periodo |
-|---|---|---|
-| **Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** | The Power Education – Prometeo | 2025 – En curso |
-| **Máster en Desarrollo de Software Full-Stack** | The Power Education – Prometeo | 2025 – En curso |
-
-- **Español:** Nativo
-- **Inglés:** Avanzado (**C1**) — comunicación profesional, código y documentación técnica
-- **Francés:** Básico (**A2**)
-
----
+## 🛠️ Arsenal Tecnológico
 
 <div align="center">
 
-¿Colaboramos en un proyecto o tienes una oportunidad Junior Backend / Full-Stack?  
-**[acusanty16@gmail.com](mailto:acusanty16@gmail.com)** · **[github.com/acusanty16-svg](https://github.com/acusanty16-svg)**
+**Backend & Lenguajes**  
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
+![Spring Security](https://img.shields.io/badge/Spring_Security-10B981?style=for-the-badge&logo=springsecurity&logoColor=white)
+![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-1E293B?style=for-the-badge&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
+**Bases de Datos**  
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=black)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+**Frontend & Multiplataforma**  
+![React](https://img.shields.io/badge/React-0EA5E9?style=for-the-badge&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+
+**DevOps, Testing & Seguridad**  
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Ubuntu Server](https://img.shields.io/badge/Ubuntu_Server-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![JUnit 5](https://img.shields.io/badge/JUnit_5-25A162?style=for-the-badge&logo=junit5&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Odoo ERP](https://img.shields.io/badge/Odoo_ERP-714B67?style=for-the-badge&logo=odoo&logoColor=white)
+
+</div>
+
+<br/>
+
+<img src="./assets/divider.svg" alt="" width="100%" />
+
+<br/>
+
+## 🎓 Formación e Idiomas
+
+| Programa | Institución | Periodo |
+|---|---|---|
+| **Grado Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** | The Power Education – Prometeo | `2025 – En curso` |
+| **Máster en Desarrollo de Software Full-Stack** | The Power Education – Prometeo | `2025 – En curso` |
+
+<p>
+  <img src="https://img.shields.io/badge/Español-Nativo-06B6D4?style=flat-square" alt="Español Nativo" />
+  <img src="https://img.shields.io/badge/Inglés-C1_Avanzado_(Profesional)-8B5CF6?style=flat-square" alt="Inglés C1" />
+  <img src="https://img.shields.io/badge/Francés-A2_Básico-10B981?style=flat-square" alt="Francés A2" />
+</p>
+
+<br/>
+
+<!-- Footer Dinámico con Olas Animadas -->
+<div align="center">
+  <a href="mailto:acusanty16@gmail.com">
+    <img src="./assets/footer-wave.svg" alt="Contacto — David Santiago Acuña Toro" width="100%" />
+  </a>
 </div>

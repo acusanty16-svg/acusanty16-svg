@@ -1,0 +1,74 @@
+<svg width="1200" height="196" viewBox="0 0 1200 196" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pilares técnicos: Backend, Datos, Seguridad y Sistemas">
+  <defs>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0E1629" />
+      <stop offset="100%" stop-color="#090E1C" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    @keyframes ledPulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+    .led1 { animation: ledPulse 2.4s ease-in-out infinite; }
+    .led2 { animation: ledPulse 2.4s ease-in-out infinite 0.6s; }
+    .led3 { animation: ledPulse 2.4s ease-in-out infinite 1.2s; }
+    .led4 { animation: ledPulse 2.4s ease-in-out infinite 1.8s; }
+  </style>
+
+  <!-- Card 1: Backend & APIs -->
+  <g transform="translate(0, 4)">
+    <rect width="286" height="188" rx="14" fill="url(#cardBg)" stroke="#164E63" stroke-width="1.4" />
+    <rect x="0" y="0" width="286" height="4" rx="2" fill="#06B6D4" />
+    <circle class="led1" cx="24" cy="30" r="5" fill="#38BDF8" />
+    <text x="38" y="35" class="sans" font-size="16" font-weight="700" fill="#F0F9FF">Backend &amp; APIs</text>
+    <text x="20" y="64" class="mono" font-size="11" fill="#38BDF8">ARQUITECTURA POR CAPAS</text>
+    <line x1="20" y1="76" x2="266" y2="76" stroke="#1E293B" stroke-width="1" />
+    <text x="20" y="102" class="sans" font-size="13" fill="#CBD5E1">• Java 21 · Spring Boot · Maven</text>
+    <text x="20" y="126" class="sans" font-size="13" fill="#CBD5E1">• Hibernate ORM · JPA · JDBC</text>
+    <text x="20" y="150" class="sans" font-size="13" fill="#CBD5E1">• Node.js · Express · Python</text>
+    <text x="20" y="172" class="mono" font-size="11.5" fill="#64748B">APIs REST · Hilos · Procesos</text>
+  </g>
+
+  <!-- Card 2: Datos & Persistencia -->
+  <g transform="translate(304, 4)">
+    <rect width="286" height="188" rx="14" fill="url(#cardBg)" stroke="#4C1D95" stroke-width="1.4" />
+    <rect x="0" y="0" width="286" height="4" rx="2" fill="#8B5CF6" />
+    <circle class="led2" cx="24" cy="30" r="5" fill="#A78BFA" />
+    <text x="38" y="35" class="sans" font-size="16" font-weight="700" fill="#F5F3FF">Datos &amp; Persistencia</text>
+    <text x="20" y="64" class="mono" font-size="11" fill="#C084FC">SQL · NOSQL · CACHE</text>
+    <line x1="20" y1="76" x2="266" y2="76" stroke="#1E293B" stroke-width="1" />
+    <text x="20" y="102" class="sans" font-size="13" fill="#CBD5E1">• PostgreSQL · MySQL · SQLite</text>
+    <text x="20" y="126" class="sans" font-size="13" fill="#CBD5E1">• MongoDB · Supabase</text>
+    <text x="20" y="150" class="sans" font-size="13" fill="#CBD5E1">• Redis (Sesiones JWT · TTL)</text>
+    <text x="20" y="172" class="mono" font-size="11.5" fill="#64748B">Modelado · Analítica · Ingesta</text>
+  </g>
+
+  <!-- Card 3: Seguridad & Calidad -->
+  <g transform="translate(608, 4)">
+    <rect width="286" height="188" rx="14" fill="url(#cardBg)" stroke="#065F46" stroke-width="1.4" />
+    <rect x="0" y="0" width="286" height="4" rx="2" fill="#10B981" />
+    <circle class="led3" cx="24" cy="30" r="5" fill="#34D399" />
+    <text x="38" y="35" class="sans" font-size="16" font-weight="700" fill="#ECFDF5">Seguridad &amp; Calidad</text>
+    <text x="20" y="64" class="mono" font-size="11" fill="#34D399">SECURE BY DESIGN</text>
+    <line x1="20" y1="76" x2="266" y2="76" stroke="#1E293B" stroke-width="1" />
+    <text x="20" y="102" class="sans" font-size="13" fill="#CBD5E1">• OWASP Top 10 (Black Box)</text>
+    <text x="20" y="126" class="sans" font-size="13" fill="#CBD5E1">• Spring Security · JWT · RBAC</text>
+    <text x="20" y="150" class="sans" font-size="13" fill="#CBD5E1">• JUnit 5 · Testcontainers</text>
+    <text x="20" y="172" class="mono" font-size="11.5" fill="#64748B">SQLi · IDOR · XSS · CSRF</text>
+  </g>
+
+  <!-- Card 4: Sistemas & Multiplataforma -->
+  <g transform="translate(912, 4)">
+    <rect width="288" height="188" rx="14" fill="url(#cardBg)" stroke="#78350F" stroke-width="1.4" />
+    <rect x="0" y="0" width="288" height="4" rx="2" fill="#F59E0B" />
+    <circle class="led4" cx="24" cy="30" r="5" fill="#FBBF24" />
+    <text x="38" y="35" class="sans" font-size="16" font-weight="700" fill="#FFFBEB">Sistemas &amp; UI</text>
+    <text x="20" y="64" class="mono" font-size="11" fill="#FBBF24">DEVOPS · WEB · MOBILE</text>
+    <line x1="20" y1="76" x2="268" y2="76" stroke="#1E293B" stroke-width="1" />
+    <text x="20" y="102" class="sans" font-size="13" fill="#CBD5E1">• Docker · Ubuntu Server · SSH</text>
+    <text x="20" y="126" class="sans" font-size="13" fill="#CBD5E1">• React · TypeScript · Vite</text>
+    <text x="20" y="150" class="sans" font-size="13" fill="#CBD5E1">• Flutter/Dart · Kotlin/Compose</text>
+    <text x="20" y="172" class="mono" font-size="11.5" fill="#64748B">Odoo ERP · Git · Postman</text>
+  </g>
+</svg>
